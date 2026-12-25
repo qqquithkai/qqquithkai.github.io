@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线影业_影视内容制作与发行_数字院线平台</title>
+<meta name="description" content="在线影业是覆盖影视投资、剧本开发、拍摄制作、版权发行与数字院线运营的综合影视内容品牌，为观众与创作团队提供从剧本到屏幕的全链路服务。">
+<meta name="keywords" content="在线影业,影视制作,数字发行,在线观影,数字院线,原创影片">
+<meta name="theme-color" content="#171c3f">
+<link rel="canonical" href="https://www.zaixianyingye.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="在线影业_影视内容制作与发行_数字院线平台">
+<meta property="og:description" content="在线影业以内容创作为核心，打通剧本孵化、拍摄制作、版权发行与数字院线分发，让好故事在线抵达观众。">
+<meta property="og:url" content="https://www.zaixianyingye.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "在线影业",
+  "alternateName": "在线影业影视内容制作与数字发行",
+  "url": "https://www.zaixianyingye.com/",
+  "description": "在线影业是一家覆盖影视投资、剧本开发、拍摄制作、版权发行与数字院线运营的综合影视内容品牌。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "北京",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "商务合作",
+    "email": "cooperation@zaixianyingye.com"
+  },
+  "knowsAbout": ["影视制作", "数字发行", "在线观影", "数字院线", "版权运营"]
+}
+</script>
+<style>
+:root{
+  --brand:#3b46c8;
+  --brand-soft:#e9ecff;
+  --brand-dark:#171c3f;
+  --accent:#f0b64a;
+  --ink:#1c2238;
+  --muted:#5d6683;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --line:#e1e6f5;
+  --radius:16px;
+  --shadow:0 18px 40px rgba(23,28,63,.11);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand)}
+h1,h2,h3{line-height:1.32;letter-spacing:-.01em}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid rgba(59,70,200,.45);outline-offset:2px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:clamp(1.1rem,4vw,2.6rem)}
+section[id]{scroll-margin-top:84px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.72rem}
+.logo{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:1.2rem;font-weight:800;color:var(--brand-dark);
+  text-decoration:none;letter-spacing:.02em;white-space:nowrap;
+}
+.logo::before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(240,182,74,.22)}
+.mainnav{display:flex;align-items:center;gap:1.3rem}
+.mainnav a{
+  color:var(--ink);text-decoration:none;font-size:.94rem;
+  padding-block:.28rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;white-space:nowrap;
+}
+.mainnav a:hover,.mainnav a[aria-current="true"]{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:44px;height:40px;background:#fff;border:1px solid var(--line);
+  border-radius:11px;font-size:1.05rem;color:var(--brand-dark);cursor:pointer;
+  transition:border-color .2s,color .2s;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .mainnav{
+    position:absolute;top:calc(100% + .55rem);left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    box-shadow:var(--shadow);padding:.55rem;display:none;
+  }
+  .mainnav.open{display:flex}
+  .mainnav a{padding:.6rem .85rem;border-radius:10px;border-bottom:0}
+  .mainnav a:hover{background:var(--brand-soft);border-bottom:0}
+}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#241f14;box-shadow:0 8px 22px rgba(240,182,74,.32)}
+.btn-primary:hover{background:#ffc861}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.13)}
+.btn-outline{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-outline:hover{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(145deg,#141935 0%,#232a63 52%,#3b46c8 100%);
+}
+.hero::before{
+  content:"";position:absolute;right:-160px;top:-200px;width:560px;height:560px;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(240,182,74,.30),transparent 72%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1fr;gap:clamp(1.8rem,5vw,3.2rem);
+  align-items:center;padding-block:clamp(2.6rem,7vw,5rem);
+}
+@media (min-width:900px){.hero-grid{grid-template-columns:1.12fr .88fr}}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.9rem);margin:0 0 1rem;font-weight:800}
+.hero-intro{color:rgba(255,255,255,.85);max-width:56ch;margin:0;font-size:clamp(.95rem,1.4vw,1.04rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.5rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));
+  gap:1rem;margin-top:2.1rem;padding-top:1.5rem;
+  border-top:1px solid rgba(255,255,255,.18);
+}
+.hero-stats strong{display:block;font-size:clamp(1.35rem,3vw,1.85rem);font-weight:800;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.7)}
+.hero-figure{position:relative;margin:0}
+.hero-figure img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;box-shadow:0 28px 60px rgba(0,0,0,.38)}
+.hero-figure figcaption{
+  position:absolute;left:.9rem;right:.9rem;bottom:.9rem;
+  background:rgba(16,21,48,.76);backdrop-filter:blur(6px);
+  color:#fff;font-size:.78rem;line-height:1.5;padding:.6rem .8rem;border-radius:12px;
+}
+
+/* ---------- Section shared ---------- */
+.section{padding-block:clamp(2.6rem,6vw,4.4rem)}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.section-dark{color:#fff;background:linear-gradient(150deg,#141935,#252c68)}
+.section-dark h2{color:#fff}
+.section-dark .lead{color:rgba(255,255,255,.78)}
+.section-head{max-width:760px;margin-bottom:clamp(1.6rem,3.5vw,2.2rem)}
+.eyebrow{
+  display:inline-block;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--brand);font-weight:800;margin-bottom:.55rem;
+}
+.section-dark .eyebrow{color:var(--accent)}
+h2{font-size:clamp(1.45rem,2.7vw,2.05rem);margin:0 0 .7rem;color:var(--brand-dark);font-weight:800}
+h3{font-size:1.06rem;margin:0 0 .45rem}
+.lead{margin:0;color:var(--muted)}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.8rem,4vw,3rem);align-items:start}
+@media (min-width:920px){.about-grid{grid-template-columns:1.15fr .85fr}}
+.about-text p{margin:0 0 1rem;color:#38405c}
+.about-text p:last-child{margin-bottom:0}
+.about-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:0 8px 24px rgba(23,28,63,.06);
+}
+.about-card h3{color:var(--brand-dark)}
+.milestones{list-style:none;margin:0;padding:0;display:grid;gap:.95rem}
+.milestones li{display:grid;grid-template-columns:4.2rem 1fr;gap:.85rem;font-size:.9rem;color:var(--muted)}
+.milestones b{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.02em}
+.about-card figure{margin:1.3rem 0 0}
+.about-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.about-card figcaption{font-size:.78rem;color:#8b93b0;margin-top:.5rem}
+
+/* ---------- Works ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  font-family:inherit;font-size:.86rem;padding:.42rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{width:min(100%,280px)}
+.search-box input{
+  font-family:inherit;font-size:.9rem;width:100%;padding:.5rem 1rem;
+  border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input::placeholder{color:#9aa1bd}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,70,200,.15)}
+
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.5rem)}
+.works-grid{grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6cdf3}
+.card img{width:100%;max-width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem .9rem;display:flex;flex-direction:column;flex:1}
+.chip{
+  display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:700;
+  color:var(--brand);background:var(--brand-soft);padding:.18rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+.card-text{color:var(--muted);font-size:.89rem;margin:.15rem 0 .7rem}
+.card-meta{font-size:.77rem;color:#8b93b0;margin:auto 0 0;letter-spacing:.02em}
+.card-actions{
+  display:flex;gap:.6rem;align-items:center;justify-content:space-between;
+  padding:.8rem 1.1rem;border-top:1px solid var(--line);
+}
+.action-btn{
+  font-family:inherit;font-size:.81rem;display:inline-flex;align-items:center;gap:.38rem;
+  padding:.34rem .82rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);cursor:pointer;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand)}
+.action-btn.liked{border-color:#e2758f;color:#cf3d68;background:#fff1f5}
+.action-btn.saved{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.empty{margin-top:1.6rem;text-align:center;color:var(--muted);font-size:.92rem}
+
+/* ---------- Service ---------- */
+.service-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.service-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.45rem 1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.service-item:hover{transform:translateY(-4px);border-color:#c6cdf3;box-shadow:var(--shadow)}
+.service-item .num{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-soft);padding:.2rem .55rem;border-radius:8px;margin-bottom:.8rem;
+}
+.service-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* ---------- Cinema ---------- */
+.cinema-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.8rem,4vw,3rem);align-items:center}
+@media (min-width:900px){.cinema-grid{grid-template-columns:1fr 1fr}}
+.cinema-list{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.cinema-list li{border-left:3px solid var(--accent);padding-left:1.05rem}
+.cinema-list strong{display:block;font-size:1.02rem;color:#fff}
+.cinema-list span{display:block;font-size:.9rem;color:rgba(255,255,255,.75)}
+.cinema-figure{margin:0}
+.cinema-figure img{border-radius:18px;aspect-ratio:16/11;object-fit:cover;box-shadow:0 24px 56px rgba(0,0,0,.36)}
+.cinema-figure figcaption{margin-top:.7rem;font-size:.79rem;color:rgba(255,255,255,.62)}
+
+/* ---------- News ---------- */
+.news-list{display:grid;gap:1.1rem}
+.news-item{
+  display:grid;grid-template-columns:1fr;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.25rem 1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+@media (min-width:760px){.news-item{grid-template-columns:7rem 1fr;gap:1.3rem}}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c6cdf3}
+.news-item time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.03em;white-space:nowrap}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item h3{margin:0;font-size:1rem}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;font-size:1rem;font-weight:600;text-align:left;
+  background:none;border:0;padding:1rem 1.2rem;color:var(--ink);cursor:pointer;
+  transition:color .2s,background .2s;
+}
+.faq-q:hover{color:var(--brand);background:#fbfcff}
+.faq-icon{
+  flex:0 0 auto;width:1.55rem;height:1.55rem;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1rem;line-height:1;
+  transition:transform .25s,background .25s,color .25s;
+}
+.faq-item.open .faq-icon{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.05rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- CTA ---------- */
+.cta-section{background:var(--brand-soft)}
+.cta-wrap{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center}
+@media (min-width:900px){.cta-wrap{grid-template-columns:1.5fr auto}}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.cta-wrap h2{margin-bottom:.55rem}
+.cta-wrap .lead{color:#3f476a}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#111634;color:rgba(255,255,255,.72);padding-block:clamp(2.2rem,5vw,3.4rem) 1.4rem}
+.site-footer::before{content:"";display:block}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:2rem}
+@media (min-width:820px){.footer-grid{grid-template-columns:1.5fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-logo{color:#fff;font-size:1.15rem;font-weight:800;margin:0 0 .7rem;letter-spacing:.02em}
+.footer-text{margin:0;font-size:.88rem;color:rgba(255,255,255,.68)}
+.footer-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-nav a{color:rgba(255,255,255,.72);text-decoration:none;font-size:.88rem;transition:color .2s}
+.footer-nav a:hover{color:var(--accent)}
+.footer-contact p{margin:0 0 .4rem;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.79rem;color:rgba(255,255,255,.55);
+}
+.footer-bottom p{margin:0}
+
+/* ---------- Floating UI ---------- */
+.to-top{
+  position:fixed;right:clamp(.9rem,3vw,2rem);bottom:clamp(.9rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand-dark);color:#fff;font-size:1.05rem;line-height:1;
+  display:inline-flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+  z-index:70;box-shadow:0 10px 26px rgba(23,28,63,.28);
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2.1rem;transform:translate(-50%,1rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:100;
+  box-shadow:0 14px 34px rgba(16,21,48,.32);max-width:min(88vw,340px);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="logo" href="#top">在线影业</a>
+    <button class="nav-toggle" type="button" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#works">内容片库</a>
+      <a href="#service">制作发行</a>
+      <a href="#cinema">数字院线</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">在线影业 · 让好故事在线抵达</h1>
+        <p class="hero-intro">
+          在线影业是一家以内容创作为核心的综合影视品牌，业务覆盖影视投资、剧本开发、拍摄制作、版权发行与数字院线运营。十年来，我们把镜头对准普通人的生活，也用技术补齐从片场到屏幕之间的每一公里。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览内容片库</a>
+          <a class="btn btn-ghost" href="#service">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>86 部</strong><span>累计出品与联合出品</span></div>
+          <div><strong>4200 万</strong><span>覆盖终端观众规模</span></div>
+          <div><strong>120 小时</strong><span>年均发行内容时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/zy-hero-2026/900/680" alt="在线影业摄制组在摄影棚内拍摄现场，导演与摄影指导正在监看画面" width="900" height="680" fetchpriority="high">
+        <figcaption>在线影业成都制作基地 · 剧情长片棚内拍摄现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">品牌故事：一间剪辑室里长成的影视品牌</h2>
+        <p class="lead">从承接短片后期到独立操盘长片项目，在线影业用十年时间把创作冲动沉淀成可复用的工业流程。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>2016 年，在线影业从一间六十平米的剪辑室起步，最初只承接短片后期与调色工作。随着团队在叙事结构上的经验积累，我们开始参与长片项目的联合投资与制片管理，逐步建立起覆盖前期开发、中期拍摄、后期制作与宣发的完整班组。</p>
+          <p>在线影业的判断标准始终朴素：故事是否真诚、人物是否可信、镜头是否服务于表达。我们不愿为噱头牺牲质量，把预算更多地放在剧本打磨与现场制作上，这也是我们的作品能在不同平台获得稳定复看率的原因。</p>
+          <p>如今，在线影业在北京设有内容与发行中心，在成都与海口设有制作基地，与三十余位青年导演、编剧保持长期合作，每年维持四到六个原创项目的开发节奏。</p>
+        </div>
+        <aside class="about-card">
+          <h3>发展节点</h3>
+          <ul class="milestones">
+            <li><b>2016</b><span>剪辑室成立，承接短片后期与调色</span></li>
+            <li><b>2019</b><span>首个独立制片长片项目开机</span></li>
+            <li><b>2022</b><span>成都制作基地落成，配备两座摄影棚</span></li>
+            <li><b>2024</b><span>数字院线上线，形成自有首播窗口</span></li>
+            <li><b>2026</b><span>原创项目年度开发量提升至六个</span></li>
+          </ul>
+          <figure>
+            <img src="https://picsum.photos/seed/zy-about-2026/720/450" alt="在线影业后期机房中的调色工作台与多屏监看设备" width="720" height="450" loading="lazy">
+            <figcaption>在线影业后期基地 · 调色与混音工作区</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容片库 -->
+  <section class="section section-alt" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Content Library</span>
+        <h2 id="works-title">内容片库：原创影片与剧集矩阵</h2>
+        <p class="lead">以下项目由在线影业独立开发或联合出品，覆盖剧情长片、迷你剧集、纪录片与竖屏短剧四种形态，均已上线合作播出渠道。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按类型筛选作品">
+          <button class="filter-btn is-active" type="button" data-cat="all">全部</button>
+          <button class="filter-btn" type="button" data-cat="movie">剧情长片</button>
+          <button class="filter-btn" type="button" data-cat="series">迷你剧集</button>
+          <button class="filter-btn" type="button" data-cat="doc">纪录片</button>
+          <button class="filter-btn" type="button" data-cat="short">竖屏短剧</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="workSearch">搜索片名或题材关键词</label>
+          <input id="workSearch" type="search" placeholder="搜索片名或题材关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid works-grid" id="worksGrid">
+
+        <article class="card work-card" data-cat="movie" data-search="长街晚风 剧情长片 老城区 改造 家庭 成都">
+          <img src="https://picsum.photos/seed/zy-film-01/800/500" alt="在线影业剧情长片《长街晚风》剧照：黄昏时分的成都老街区与行人" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">剧情长片</span>
+            <h3>《长街晚风》</h3>
+            <p class="card-text">老城区改造背景下的两代人故事，全片成都取景，由在线影业独立制片完成。</p>
+            <p class="card-meta">2026 · 118 分钟 · 院线 / 流媒体</p>
+          </div>
+          <div class="card-actions">
+            <button class="action-btn like-btn" type="button" data-base="128" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">128</span></button>
+            <button class="action-btn save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="save-label">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="series" data-search="潮汐档案 迷你剧集 海洋 科考 青岛 三亚">
+          <img src="https://picsum.photos/seed/zy-film-02/800/500" alt="在线影业迷你剧集《潮汐档案》剧照：科考船甲板与海面日出" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">迷你剧集</span>
+            <h3>《潮汐档案》</h3>
+            <p class="card-text">八集海洋科考题材，跟组横跨青岛与三亚，实景呈现海上作业细节。</p>
+            <p class="card-meta">2025 · 8 集 × 45 分钟 · 数字院线首播</p>
+          </div>
+          <div class="card-actions">
+            <button class="action-btn like-btn" type="button" data-base="96" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">96</span></button>
+            <button class="action-btn save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="save-label">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="doc" data-search="山海不远 纪录片 乡村教师 教育 长片">
+          <img src="https://picsum.photos/seed/zy-film-03/800/500" alt="在线影业纪录长片《山海不远》剧照：山区教室里的黑板与学生" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">纪录片</span>
+            <h3>《山海不远》</h3>
+            <p class="card-text">跟拍三位乡村教师一整年，用克制的镜头记录日常里的坚持。</p>
+            <p class="card-meta">2025 · 96 分钟 · 纪录长片</p>
+          </div>
+          <div class="card-actions">
+            <button class="action-btn like-btn" type="button" data-base="174" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">174</span></button>
+            <button class="action-btn save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="save-label">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="short" data-search="第九次彩排 竖屏短剧 话剧社 舞台 都市">
+          <img src="https://picsum.photos/seed/zy-film-04/800/500" alt="在线影业竖屏短剧《第九次彩排》剧照：社区剧场舞台灯光与演员" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">竖屏短剧</span>
+            <h3>《第九次彩排》</h3>
+            <p class="card-text">30 集竖屏短剧，讲述一支社区话剧社的舞台事故自救记。</p>
+            <p class="card-meta">2026 · 30 集 × 3 分钟 · 移动端独播</p>
+          </div>
+          <div class="card-actions">
+            <button class="action-btn like-btn" type="button" data-base="243" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">243</span></button>
+            <button class="action-btn save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="save-label">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="movie" data-search="巷口的灯 剧情长片 夜班 出租车 长镜头">
+          <img src="https://picsum.photos/seed/zy-film-05/800/500" alt="在线影业剧情长片《巷口的灯》剧照：夜间出租车与巷口路灯" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">剧情长片</span>
+            <h3>《巷口的灯》</h3>
+            <p class="card-text">夜班出租司机与陌生乘客的公路小品，长镜头与实景收音为主要手法。</p>
+            <p class="card-meta">2024 · 104 分钟 · 院线 / 电视端</p>
+          </div>
+          <div class="card-actions">
+            <button class="action-btn like-btn" type="button" data-base="188" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">188</span></button>
+            <button class="action-btn save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="save-label">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="doc" data-search="码头十二时 纪录片 内河码头 轮转作业 工业">
+          <img src="https://picsum.photos/seed/zy-film-06/800/500" alt="在线影业纪录片《码头十二时》剧照：内河码头吊机与集装箱作业" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="chip">纪录片</span>
+            <h3>《码头十二时》</h3>
+            <p class="card-text">记录一座内河码头二十四小时轮转作业，声音设计全部现场采集。</p>
+            <p class="card-meta">2026 · 78 分钟 · 影展版 / 网络版</p>
+          </div>
+          <div class="card-actions">
+            <button class="action-btn like-btn" type="button" data-base="152" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">152</span></button>
+            <button class="action-btn save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="save-label">收藏</span></button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="worksEmpty" hidden>没有匹配的作品，换个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <!-- 制作与发行 -->
+  <section class="section" id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Capability</span>
+        <h2 id="service-title">制作与发行：把工业流程做扎实</h2>
+        <p class="lead">在线影业把每个项目拆成可控的四个环节，每个环节都有明确负责人与验收标准，保证创意在传递中不损耗。</p>
+      </div>
+      <div class="grid service-grid">
+        <article class="service-item">
+          <span class="num">01</span>
+          <h3>剧本开发</h3>
+          <p>“故事会 + 剧本医生”双轨推进，每月两次内部读本，外部顾问参与结构诊断，平均每个项目经历三轮以上大改。</p>
+        </article>
+        <article class="service-item">
+          <span class="num">02</span>
+          <h3>拍摄制作</h3>
+          <p>自有摄影、灯光、录音与美术班组常驻成都与海口基地，可承接 4K 及以上规格的实景拍摄与棚内项目。</p>
+        </article>
+        <article class="service-item">
+          <span class="num">03</span>
+          <h3>版权发行</h3>
+          <p>渠道覆盖院线、卫视、流媒体与海外华语频道，为每个项目单独设计窗口期与区域授权方案，减少档期冲突。</p>
+        </article>
+        <article class="service-item">
+          <span class="num">04</span>
+          <h3>技术分发</h3>
+          <p>4K HDR 转码、多语字幕本地化、CDN 边缘分发与播放数据回传，确保不同网络条件下都能稳定起播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数字院线 -->
+  <section class="section section-dark" id="cinema" aria-labelledby="cinema-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Digital Cinema</span>
+        <h2 id="cinema-title">数字院线：在线观影的稳定体验</h2>
+        <p class="lead">在线影业自建的数字院线，既为自有作品提供首播窗口，也为中小制作团队打开一条通往观众的稳定通道。</p>
+      </div>
+      <div class="cinema-grid">
+        <ul class="cinema-list">
+          <li>
+            <strong>多端同步</strong>
+            <span>手机、平板、电视端与网页端共用一份观看进度，换设备不丢片。</span>
+          </li>
+          <li>
+            <strong>4K HDR 与自适应码率</strong>
+            <span>根据实时带宽调整清晰度，弱网环境下优先保证画面连续。</span>
+          </li>
+          <li>
+            <strong>窗口期管理</strong>
+            <span>与院线、平台档期提前对齐，避免同一作品多渠道撞档造成分流。</span>
+          </li>
+          <li>
+            <strong>会员与放映活动</strong>
+            <span>会员优先观看新片，并参与每月一次的主创线上见面与看片会。</span>
+          </li>
+        </ul>
+        <figure class="cinema-figure">
+          <img src="https://picsum.photos/seed/zy-cinema-2026/840/580" alt="在线影业数字院线的在线观影界面，多设备同步播放与片单列表" width="840" height="580" loading="lazy">
+          <figcaption>在线影业数字院线 · 多端同步播放界面示意</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业资讯 -->
+  <section class="section section-alt" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Newsroom</span>
+        <h2 id="news-title">行业资讯与观察</h2>
+        <p class="lead">片单发布、技术升级与青年创作者计划的进展，会在这里第一时间更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026 / 12 / 18</time>
+          <div>
+            <h3>在线影业公布 2027 年度片单，六个原创项目进入开发</h3>
+            <p>片单包含两部剧情长片、两部迷你剧集与两部纪录长片，题材集中在城市更新、海洋科考与乡村教育三个方向，预计 2027 年第二季度陆续开机。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-30">2026 / 11 / 30</time>
+          <div>
+            <h3>数字院线完成播放内核升级，移动端首帧时间缩短四成</h3>
+            <p>升级后的在线影业数字院线采用自适应码率与预测加载策略，弱网环境下卡顿率明显下降，同时新增字幕字号与对比度调节功能。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-22">2026 / 10 / 22</time>
+          <div>
+            <h3>青年导演扶持计划第三期开放报名</h3>
+            <p>该计划由在线影业与三家后期公司共同发起，入选项目可获得剧本打磨、后期制作与发行推广的全流程支持，报名截止至 2027 年 1 月 20 日。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p class="lead">关于观看渠道、项目投递与合作的集中解答。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">在线影业的作品在哪些平台可以观看？<span class="faq-icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>院线长片在院线下线后进入合作视频平台；迷你剧集与竖屏短剧在数字院线首播，随后同步至多个主流播出渠道。具体排期可在内容片库的项目信息中查看。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">如何向在线影业投递剧本或项目？<span class="faq-icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>将项目书、三到五页故事大纲与主创简介发送至 submit@zaixianyingye.com。我们会在十个工作日内完成初筛，通过初筛的项目将安排一次线上提案会。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">在线影业接受联合投资吗？<span class="faq-icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>接受。在线影业的项目均开放部分份额给联合出品方，投资结构、收益分配与退出机制会在尽职调查阶段以书面形式明确，不接受口头约定。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">数字院线的会员有哪些权益？<span class="faq-icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>会员可享受新片首播优先观看、4K HDR 画质、离线缓存与无广告观影，同时获得每月一次的主创线上见面会名额。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">在线影业提供器材租赁或拍摄场地吗？<span class="faq-icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>成都与海口基地的部分摄影棚、后期机房与调色间对外开放档期，按周计价，需提前十五天预约并签署设备使用协议。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作联系 -->
+  <section class="section cta-section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap cta-wrap">
+      <div>
+        <h2 id="contact-title">开始一次合作对话</h2>
+        <p class="lead">项目投递、联合出品或发行渠道合作，在线影业的制片与合作团队会在三个工作日内回复。合作邮箱：cooperation@zaixianyingye.com</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        <a class="btn btn-outline" href="#works">回到内容片库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-logo">在线影业</p>
+      <p class="footer-text">在线影业是一家覆盖影视投资、剧本开发、拍摄制作、版权发行与数字院线运营的综合影视内容品牌，总部位于北京，在成都与海口设有制作基地。</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#works">内容片库</a></li>
+        <li><a href="#service">制作发行</a></li>
+        <li><a href="#cinema">数字院线</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
+      <h3>联系我们</h3>
+      <p>商务合作：cooperation@zaixianyingye.com</p>
+      <p>项目投递：submit@zaixianyingye.com</p>
+      <p>北京 · 成都 · 海口</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 在线影业 · 影视内容制作与数字发行</p>
+    <p>本站内容为品牌展示与行业资讯</p>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainnav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2300);
+  }
+
+  /* ---------- 片库筛选与搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('worksEmpty');
+  var activeCat = 'all';
+
+  function applyFilter() {
+    var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function (card) {
+      var okCat = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.dataset.search || '') + ' ' + (card.querySelector('h3') ? card.querySelector('h3').textContent : '');
+      var okQ = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    if (emptyTip) emptyTip.hidden = visible !== 0;
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) { b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeCat = btn.dataset.cat || 'all';
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    var base = Number(btn.dataset.base || 0);
+    var countEl = btn.querySelector('.count');
+    btn.addEventListener('click', function () {
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      if (countEl) countEl.textContent = String(liked ? base + 1 : base);
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function (btn) {
+    var label = btn.querySelector('.save-label');
+    var ico = btn.querySelector('.ico');
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      if (label) label.textContent = saved ? '已收藏' : '收藏';
+      if (ico) ico.textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      if (!item) return;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      function done() { showToast('已复制本页链接到剪贴板'); }
+      function fail() {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        } catch (e) {
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      } else {
+        fail();
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function () {
+      toTop.classList.toggle('show', window.pageYOffset > 420);
+    }, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* ---------- 当前导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.mainnav a'));
+  if ('IntersectionObserver' in window && sections.length) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var id = '#' + entry.target.id;
+        navLinks.forEach(function (a) {
+          if (a.getAttribute('href') === id) {
+            a.setAttribute('aria-current', 'true');
+          } else {
+            a.removeAttribute('aria-current');
+          }
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function (s) { obs.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
