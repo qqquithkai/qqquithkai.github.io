@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂无人极品_天堂无人极品新区_无人极品装备攻略</title>
+<meta name="description" content="天堂无人极品是经典MMORPG怀旧服，提供无人值守挂机、极品装备掉落保护与新区开服资讯，官网下载与职业加点攻略一站直达。">
+<meta name="keywords" content="天堂无人极品,天堂无人极品新区,无人极品装备,极品装备掉落,无人值守挂机">
+<meta name="theme-color" content="#0c0d1b">
+<link rel="canonical" href="/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="天堂无人极品_天堂无人极品新区_无人极品装备攻略">
+<meta property="og:description" content="经典MMORPG怀旧服，无人值守挂机、极品装备掉落保护、新区开服资讯与职业加点攻略。">
+<meta property="og:image" content="https://picsum.photos/seed/ttjipincover/1200/630">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "天堂无人极品",
+      "url": "https://www.tiantangwurenjipin.cn/",
+      "inLanguage": "zh-CN",
+      "description": "天堂无人极品是经典MMORPG怀旧服，提供无人值守挂机、极品装备掉落保护与新区开服资讯。"
+    },
+    {
+      "@type": "Organization",
+      "name": "天堂无人极品",
+      "url": "https://www.tiantangwurenjipin.cn/",
+      "logo": "https://picsum.photos/seed/ttjipinlogo/180/180",
+      "slogan": "离线八小时，照样刷极品"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "天堂无人极品需要点卡吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "基础游戏内容免费开放，仓库扩容与部分外观可使用游戏内货币兑换。"}
+        },
+        {
+          "@type": "Question",
+          "name": "无人值守会被判定违规吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "无人值守是本服官方功能，角色在安全区外按预设路线运行，不干扰其他玩家，不会触发处罚。"}
+        },
+        {
+          "@type": "Question",
+          "name": "极品装备可以自由交易吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以，交易记录与掉落来源一并保留，出现争议可提交记录申诉。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0c0d1b;
+  --bg-soft:#12142a;
+  --card:#181b34;
+  --card-2:#1e2240;
+  --gold:#e8b24a;
+  --gold-soft:#f3cf86;
+  --violet:#8a6bff;
+  --teal:#3ecfb2;
+  --text:#e9ebf7;
+  --muted:#9aa2c4;
+  --line:rgba(255,255,255,.09);
+  --radius:16px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.78;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3{line-height:1.32;margin:0 0 .7rem}
+h2{font-size:clamp(1.5rem,3.1vw,2.05rem)}
+h3{font-size:1.06rem}
+p{margin:0 0 1rem;color:#d7dbee}
+.wrap{width:min(1120px,90vw);margin:0 auto}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(12,13,27,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.06em;
+  color:var(--gold);
+  background:linear-gradient(92deg,var(--gold),var(--gold-soft));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.nav ul{display:flex;gap:1.55rem;list-style:none;margin:0;padding:0}
+.nav a{
+  position:relative;display:inline-block;padding:.35rem 0;
+  font-size:.94rem;color:var(--muted);
+  border-bottom:2px solid transparent;
+  transition:color .22s ease,border-color .22s ease;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--gold-soft);border-bottom-color:var(--gold)}
+.nav-toggle{
+  display:none;align-items:center;gap:.45rem;
+  background:transparent;border:1px solid var(--line);border-radius:10px;
+  color:var(--text);padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--gold);color:var(--gold-soft)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 18% 26%,rgba(138,107,255,.30),transparent 56%),
+    radial-gradient(circle at 82% 8%,rgba(232,178,74,.18),transparent 52%),
+    radial-gradient(circle at 60% 92%,rgba(62,207,178,.12),transparent 50%);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;margin:0 0 1rem;
+  font-size:.82rem;letter-spacing:.14em;color:var(--gold-soft);
+  border:1px solid rgba(232,178,74,.35);border-radius:999px;padding:.28rem .85rem;
+  background:rgba(232,178,74,.08);
+}
+.hero h1{font-size:clamp(1.95rem,4.6vw,3.05rem);font-weight:800}
+.hero h1 .hl{color:var(--gold-soft)}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.08rem);color:#c8cde6;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0 1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:linear-gradient(96deg,var(--gold),var(--gold-soft));color:#181a2e;box-shadow:0 10px 26px rgba(232,178,74,.26)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(232,178,74,.34)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.18);color:var(--text)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;list-style:none;margin:0;padding:0}
+.hero-stats li{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:.7rem .6rem;text-align:center}
+.hero-stats b{display:block;font-size:1.24rem;color:var(--gold-soft);letter-spacing:.02em}
+.hero-stats span{font-size:.76rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  width:100%;border-radius:22px;border:1px solid rgba(232,178,74,.28);
+  box-shadow:0 26px 60px rgba(0,0,0,.55);
+  aspect-ratio:16/11;object-fit:cover;
+  filter:saturate(1.05) contrast(1.03);
+}
+.hero-badge{
+  position:absolute;left:-.4rem;bottom:1.2rem;
+  background:rgba(18,20,42,.92);border:1px solid rgba(232,178,74,.4);
+  border-radius:14px;padding:.65rem 1rem;font-size:.82rem;color:var(--gold-soft);
+  box-shadow:0 14px 30px rgba(0,0,0,.45);
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{
+  display:block;font-size:.78rem;letter-spacing:.18em;color:var(--violet);margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted)}
+.alt{background:linear-gradient(180deg,rgba(18,20,42,.9),rgba(12,13,27,.4))}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--card-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+  transition:transform .26s ease,border-color .26s ease,box-shadow .26s ease;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(232,178,74,.5);box-shadow:0 20px 42px rgba(0,0,0,.48)}
+.feature{padding:1.4rem 1.3rem}
+.feature .ico{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.5rem;height:2.5rem;border-radius:12px;margin-bottom:.85rem;
+  background:rgba(138,107,255,.16);color:var(--violet);font-weight:800;font-size:.95rem;
+  border:1px solid rgba(138,107,255,.34);
+}
+.feature p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.filter-btn{
+  border:1px solid var(--line);background:transparent;color:var(--muted);
+  padding:.46rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.filter-btn:hover{color:var(--gold-soft);border-color:rgba(232,178,74,.5)}
+.filter-btn.active{background:var(--gold);color:#181a2e;border-color:var(--gold);font-weight:600}
+.gear-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem}
+.gear .card-body{padding:1.1rem 1.2rem 1.3rem}
+.gear img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.gear .tag{
+  display:inline-block;font-size:.74rem;color:var(--teal);
+  border:1px solid rgba(62,207,178,.36);border-radius:999px;padding:.1rem .6rem;margin-bottom:.6rem;
+  background:rgba(62,207,178,.08);
+}
+.gear p{font-size:.9rem;color:var(--muted);margin:0}
+.gear.hidden{display:none}
+
+/* jobs */
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.job{padding:1.3rem 1.25rem;background:linear-gradient(180deg,var(--card),var(--card-2));border:1px solid var(--line);border-radius:var(--radius);transition:border-color .25s ease,transform .25s ease}
+.job:hover{border-color:rgba(138,107,255,.55);transform:translateY(-5px)}
+.job h3{color:var(--gold-soft);font-size:1rem}
+.job p{font-size:.9rem;color:var(--muted);margin:0}
+.job .meta{display:block;margin-top:.75rem;font-size:.78rem;color:var(--teal)}
+
+/* news */
+.news-list{display:grid;gap:1.1rem}
+.news{
+  background:linear-gradient(180deg,var(--card),var(--card-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;
+  display:grid;grid-template-columns:1fr auto;gap:1rem 1.5rem;align-items:start;
+  transition:border-color .25s ease,box-shadow .25s ease;
+}
+.news:hover{border-color:rgba(232,178,74,.45);box-shadow:0 14px 34px rgba(0,0,0,.36)}
+.news-head{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:var(--muted);margin-bottom:.5rem}
+.news-tag{color:var(--violet);border:1px solid rgba(138,107,255,.4);border-radius:999px;padding:.08rem .6rem;background:rgba(138,107,255,.1)}
+.news p{font-size:.92rem;color:var(--muted);margin:0}
+.news-actions{display:flex;flex-direction:column;gap:.55rem;align-items:stretch;min-width:5.6rem}
+.like,.fav{
+  display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:999px;padding:.4rem .85rem;font-size:.84rem;cursor:pointer;
+  transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease;
+}
+.like:hover,.fav:hover{color:var(--gold-soft);border-color:rgba(232,178,74,.5);transform:translateY(-1px)}
+.like.on{color:#181a2e;background:var(--gold);border-color:var(--gold);font-weight:700}
+.fav.on{color:#181a2e;background:var(--teal);border-color:var(--teal);font-weight:700}
+
+/* faq */
+.faq details{
+  background:linear-gradient(180deg,var(--card),var(--card-2));
+  border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.25rem;margin-bottom:.8rem;
+  transition:border-color .22s ease;
+}
+.faq details[open]{border-color:rgba(232,178,74,.45)}
+.faq summary{
+  list-style:none;cursor:pointer;font-weight:600;color:var(--text);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.85rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:rgba(18,20,42,.75);padding:2.4rem 0 2.8rem}
+.footer-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem}
+.footer-logo{font-weight:800;color:var(--gold);font-size:1.05rem;margin:0 0 .4rem;letter-spacing:.05em}
+.site-footer .desc{font-size:.88rem;color:var(--muted);margin:0 0 .9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.tags li{font-size:.76rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem}
+.fnav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;font-size:.9rem;justify-content:flex-end}
+.fnav a{color:var(--muted);transition:color .2s ease}
+.fnav a:hover{color:var(--gold-soft)}
+.copy{grid-column:1/-1;font-size:.8rem;color:#7e86a8;border-top:1px solid var(--line);padding-top:1.1rem;margin:0}
+
+/* modal / toast / backtop */
+.modal{
+  position:fixed;inset:0;z-index:120;display:none;
+  background:rgba(6,7,16,.76);backdrop-filter:blur(4px);
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.open{display:flex}
+.modal-card{
+  position:relative;max-width:30rem;width:100%;
+  background:linear-gradient(180deg,#1b1f3a,#141733);
+  border:1px solid rgba(232,178,74,.4);border-radius:18px;padding:1.7rem 1.6rem 1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.6);
+}
+.modal-card h3{color:var(--gold-soft);font-size:1.1rem}
+.modal-card p{font-size:.92rem;color:var(--muted)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;width:2rem;height:2rem;
+  border-radius:50%;border:1px solid var(--line);background:transparent;
+  color:var(--muted);cursor:pointer;font-size:1.05rem;line-height:1;
+}
+.modal-close:hover{color:var(--gold-soft);border-color:rgba(232,178,74,.5)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:linear-gradient(96deg,var(--gold),var(--gold-soft));color:#181a2e;
+  padding:.68rem 1.35rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .28s ease,transform .28s ease;z-index:140;
+  box-shadow:0 16px 36px rgba(232,178,74,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.3rem;bottom:1.3rem;z-index:110;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid rgba(232,178,74,.45);background:rgba(18,20,42,.92);
+  color:var(--gold-soft);font-size:.95rem;cursor:pointer;
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,background .25s ease;
+}
+.backtop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.backtop:hover{background:var(--gold);color:#181a2e}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .hero-badge{left:.8rem;bottom:.9rem}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-inner{grid-template-columns:1fr}
+  .fnav{justify-content:flex-start}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:68px}
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:rgba(18,20,42,.98);border-bottom:1px solid var(--line);
+    border-radius:0 0 14px 14px;box-shadow:0 20px 40px rgba(0,0,0,.5);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  .nav li a{display:block;padding:.85rem 1.2rem;border-bottom:1px solid rgba(255,255,255,.05);border-left:2px solid transparent}
+  .nav li a:hover{border-left-color:var(--gold)}
+  .news{grid-template-columns:1fr}
+  .news-actions{flex-direction:row;justify-content:flex-start}
+  .hero h1{font-size:clamp(1.75rem,7vw,2.2rem)}
+  .btn{padding:.65rem 1.25rem;font-size:.9rem}
+  .hero-stats b{font-size:1.1rem}
+}
+@media (max-width:480px){
+  .wrap{width:92vw}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.5rem}
+  .hero-badge{position:static;display:inline-block;margin-top:.9rem}
+  .backtop{right:.9rem;bottom:.9rem;width:2.6rem;height:2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天堂无人极品 首页">天堂无人极品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#gear">极品装备</a></li>
+        <li><a href="#jobs">职业玩法</a></li>
+        <li><a href="#news">开服资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">经典 MMORPG 怀旧服 · 2026 冬季赛季</p>
+        <h1>天堂无人极品：<span class="hl">无人值守</span>也能集齐极品装备</h1>
+        <p class="lead">沿用经典天堂世界观，开放离线挂机、掉落保护与自由交易。你上班的八小时里，角色依旧在替你巡逻、拾取、把装备收进仓库。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看开服时间</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制官网链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><b>4</b><span>经典职业体系</span></li>
+          <li><b>8h</b><span>离线挂机累计</span></li>
+          <li><b>0</b><span>外挂误判风险</span></li>
+          <li><b>100%</b><span>极品掉落可溯源</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/ttjipinhero/960/660" width="960" height="660" alt="天堂无人极品游戏场景中城堡与集结的血盟成员" fetchpriority="high">
+        <p class="hero-badge">冬季赛季 · 掉落保护已开启</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BRAND</span>
+        <h2>关于天堂无人极品</h2>
+      </div>
+      <p>天堂无人极品是一款沿用经典天堂设定的怀旧向 MMORPG 服务区。我们保留了骑士、精灵、法师、王族四大职业，以及血盟、攻城战、自由交易等核心玩法，同时在掉率与成长节奏上重新排列：普通怪物也会掉落高等级材料，装备获取路径不再绑定单一刷点，新老玩家都能在同一个世界找到自己的节奏。</p>
+      <p>针对上班族与回归玩家的作息，本服把无人值守做成了常规功能。角色在安全区外可按预设路线巡逻、自动拾取与回城补给，离线八小时同样累计经验与掉落。系统会记录每一件极品装备的掉落时间、来源与归属，减少挂机过程中产生的装备纠纷。</p>
+      <div class="grid-3">
+        <article class="card feature">
+          <span class="ico" aria-hidden="true">01</span>
+          <h3>经典设定</h3>
+          <p>地图、怪物、血盟与攻城战沿用原版框架，老玩家回归无需重新熟悉操作与界面。</p>
+        </article>
+        <article class="card feature">
+          <span class="ico" aria-hidden="true">02</span>
+          <h3>无人值守</h3>
+          <p>预设巡逻路线与自动补给，离线时段照常累计经验与掉落，白天上班晚上收菜。</p>
+        </article>
+        <article class="card feature">
+          <span class="ico" aria-hidden="true">03</span>
+          <h3>极品可溯源</h3>
+          <p>每件极品装备的来源、掉落时间与交易记录全程可查，争议处理有据可依。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GEAR</span>
+        <h2>极品装备图鉴</h2>
+        <p>极品装备的获取路径是天堂无人极品玩家最关心的话题。下面按类别整理了当前版本的主流掉落与产出方式，点击标签即可快速筛选。</p>
+      </div>
+      <div class="filters" role="group" aria-label="装备类别筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="weapon" type="button">武器</button>
+        <button class="filter-btn" data-filter="armor" type="button">防具</button>
+        <button class="filter-btn" data-filter="accessory" type="button">饰品</button>
+        <button class="filter-btn" data-filter="scroll" type="button">卷轴</button>
+      </div>
+      <div class="gear-grid" id="gearGrid">
+        <article class="card gear" data-cat="weapon">
+          <img src="https://picsum.photos/seed/longya/640/400" width="640" height="400" alt="天堂无人极品武器龙牙长枪图鉴配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">武器</span>
+            <h3>龙牙长枪</h3>
+            <p>骑士近战主力武器，火山口区域的火焰守卫队长掉落，攻速加成稳定。</p>
+          </div>
+        </article>
+        <article class="card gear" data-cat="armor">
+          <img src="https://picsum.photos/seed/youming/640/400" width="640" height="400" alt="天堂无人极品防具幽冥铠甲外观配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">防具</span>
+            <h3>幽冥铠甲</h3>
+            <p>高魔防重甲，攻城战前排血盟成员的常规选择，抗集火能力出色。</p>
+          </div>
+        </article>
+        <article class="card gear" data-cat="accessory">
+          <img src="https://picsum.photos/seed/xingyun/640/400" width="640" height="400" alt="天堂无人极品饰品星陨护符配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">饰品</span>
+            <h3>星陨护符</h3>
+            <p>佩戴后提升 12% 掉落加成，无人值守时段同样生效，是挂机党的常备货。</p>
+          </div>
+        </article>
+        <article class="card gear" data-cat="weapon">
+          <img src="https://picsum.photos/seed/jingling/640/400" width="640" height="400" alt="天堂无人极品精灵短弓武器图鉴配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">武器</span>
+            <h3>精灵短弓</h3>
+            <p>精灵职业远程武器，配合敏捷加点可连续输出，适合长时间单点挂机。</p>
+          </div>
+        </article>
+        <article class="card gear" data-cat="scroll">
+          <img src="https://picsum.photos/seed/fusu/640/400" width="640" height="400" alt="天堂无人极品复苏卷轴道具配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">卷轴</span>
+            <h3>复苏卷轴</h3>
+            <p>死亡后自动复活并保留三成经验，是挂机背包里最不该缺的一格。</p>
+          </div>
+        </article>
+        <article class="card gear" data-cat="armor">
+          <img src="https://picsum.photos/seed/wangzu/640/400" width="640" height="400" alt="天堂无人极品王族披风外观配图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">防具</span>
+            <h3>王族披风</h3>
+            <p>血盟盟主专属外观，附带一定比例的伤害减免，攻城战时辨识度很高。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CLASS</span>
+        <h2>职业定位与加点建议</h2>
+        <p>目前开放的四个职业分工清晰：骑士承担前排与控场，精灵负责远程输出与治疗，法师以范围清怪见长，王族主导血盟与攻城指挥。以下方向来自近期开服数据统计，供回归玩家参考。</p>
+      </div>
+      <div class="jobs">
+        <article class="job">
+          <h3>骑士 · 前排控场</h3>
+          <p>体质优先，核心装备为幽冥铠甲与龙牙长枪，挂机路线建议火山口外围，容错率高。</p>
+          <span class="meta">推荐挂机时长：8 小时+</span>
+        </article>
+        <article class="job">
+          <h3>精灵 · 远程输出</h3>
+          <p>敏捷优先，精灵短弓配星陨护符，边打边拾取，适合长时间的无人值守节奏。</p>
+          <span class="meta">推荐挂机时长：6～10 小时</span>
+        </article>
+        <article class="job">
+          <h3>法师 · 范围清怪</h3>
+          <p>智力优先，清怪效率全职业最高，但背包里请常备复苏卷轴，避免离线损失。</p>
+          <span class="meta">推荐挂机时长：4～8 小时</span>
+        </article>
+        <article class="job">
+          <h3>王族 · 血盟调度</h3>
+          <p>魅力与统率并重，负责血盟集结与攻城指挥，穿上王族披风后站位更清晰。</p>
+          <span class="meta">推荐挂机时长：按攻城日程</span>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem">
+        <button class="btn btn-ghost" id="openAuthor" type="button">查看主策点评</button>
+      </p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWS</span>
+        <h2>开服资讯与活动</h2>
+        <p>以下是近期与新区相关的公告。点赞与收藏状态保存在当前浏览器，可随时切换。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div>
+            <div class="news-head">
+              <span class="news-date">2026-12-20</span>
+              <span class="news-tag">开服</span>
+            </div>
+            <h3>12 月 28 日新服「天穹」开启</h3>
+            <p>新服默认开启无人值守功能，前七天极品装备掉落保护生效，血盟攻城将在开服第十日对外开放报名。</p>
+          </div>
+          <div class="news-actions">
+            <button class="like" type="button" data-count="128" aria-label="点赞这条资讯">♡ <span>128</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news">
+          <div>
+            <div class="news-head">
+              <span class="news-date">2026-12-18</span>
+              <span class="news-tag">调整</span>
+            </div>
+            <h3>极品装备掉落调整公告</h3>
+            <p>火山口与幽冥地牢的极品装备掉率上调 15%，同时取消同账号多角色的掉落衰减机制，挂机收益更透明。</p>
+          </div>
+          <div class="news-actions">
+            <button class="like" type="button" data-count="96" aria-label="点赞这条资讯">♡ <span>96</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="news">
+          <div>
+            <div class="news-head">
+              <span class="news-date">2026-12-15</span>
+              <span class="news-tag">活动</span>
+            </div>
+            <h3>冬季血盟攻城战报名中</h3>
+            <p>赛季报名截至 1 月 5 日，参赛血盟可领取王族披风外观奖励，冠军血盟额外获得一周的掉落加成。</p>
+          </div>
+          <div class="news-actions">
+            <button class="like" type="button" data-count="74" aria-label="点赞这条资讯">♡ <span>74</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>玩家咨询最多的四个问题，点击即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>天堂无人极品需要点卡吗？</summary>
+          <p>不需要。基础游戏内容免费开放，仓库扩容与部分外观可使用游戏内货币兑换，不设强制付费点。</p>
+        </details>
+        <details>
+          <summary>无人值守会被判定违规吗？</summary>
+          <p>不会。无人值守是官方功能，角色在安全区外按预设路线运行，不干扰其他玩家，也不会触发任何处罚。</p>
+        </details>
+        <details>
+          <summary>极品装备可以自由交易吗？</summary>
+          <p>可以。极品装备支持自由交易，交易记录与掉落来源一并保留，出现争议可提交记录进行申诉。</p>
+        </details>
+        <details>
+          <summary>新手的第一个血盟怎么选？</summary>
+          <p>建议优先选择活跃时段与自身作息匹配的血盟，攻城战前一周再确认席位，避免长期挂机没人响应。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-logo">天堂无人极品</p>
+      <p class="desc">经典 MMORPG 怀旧服 · 无人值守玩法 · 极品装备自由交易</p>
+      <ul class="tags">
+        <li>天堂无人极品新区</li>
+        <li>无人值守挂机</li>
+        <li>极品装备掉落</li>
+        <li>血盟攻城战</li>
+        <li>职业加点攻略</li>
+      </ul>
+    </div>
+    <nav class="fnav" aria-label="页脚导航">
+      <a href="#intro">品牌介绍</a>
+      <a href="#gear">极品装备</a>
+      <a href="#jobs">职业玩法</a>
+      <a href="#news">开服资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <p class="copy">© 2026 天堂无人极品 版权所有。页面内容用于品牌与玩法说明，与任何第三方主体无关。</p>
+  </div>
+</footer>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeAuthor" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="authorTitle">主策点评 · 阿曜</h3>
+    <p>阿曜，天堂无人极品主策划，参与过三个怀旧服版本的数值设计。本次冬季赛季的核心目标，是把无人值守做成常规玩法而不是外挂替代品，让上班族玩家也能公平地拿到极品装备。</p>
+    <p>关于掉率：火山口与幽冥地牢的调整会在 12 月 28 日随新服同步生效，届时极品装备的掉落记录将全部支持溯源查询。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var gearCards = document.querySelectorAll('#gearGrid .gear');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      gearCards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('on');
+      count = on ? count + 1 : count - 1;
+      btn.setAttribute('data-count', count);
+      span.textContent = count;
+      btn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制');
+      }).catch(function(){
+        showToast('链接已准备好，请手动复制地址栏');
+      });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  // 作者弹窗
+  var modal = document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    modal.classList.add('open');
+  });
+  document.getElementById('closeAuthor').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
